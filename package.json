@@ -1,0 +1,17 @@
+{
+  "name": "conway-game-api",
+  "version": "1.0.0",
+  "description": "REST API для хранения карт Conway's Game of Life (задание часть 2)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["conway", "game-of-life", "api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.6.0",
+    "express": "^4.21.0"
+  }
+}
